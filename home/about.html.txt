@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About – GUYMYSTERIOUS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span>GUY</span>MYSTERIOUS
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="section-title">Who is GUYMYSTERIOUS?</h1>
+          <p class="section-subtitle">
+            A voice somewhere between confession, chaos, and quiet observation.
+          </p>
+        </div>
+        <div class="post-body">
+          <p>
+            This space is for the ones who carry a quiet ache and still show up
+            to love, to lose, to try again. It’s a home for mystery, life
+            experiences, drama, lessons, poems, and all the roller coasters
+            that come with desire and passion.
+          </p>
+          <p>
+            I write like I’m talking to one person: you. The mysterious reader
+            I don’t know by name, but somehow recognize by the way you keep
+            reading. Some pieces are soft, some are messy, all of them are
+            honest in the only way I know how to be.
+          </p>
+          <p>
+            If you’ve ever felt like your life is a series of plot twists no
+            one warned you about, you’re in the right place.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> GUYMYSTERIOUS – for the ones who feel the quiet ache.</div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

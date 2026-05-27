@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Post – GUYMYSTERIOUS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span>GUY</span>MYSTERIOUS
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="post-header">
+      <div class="container">
+        <div class="card-kicker" data-post-category>Category</div>
+        <h1 class="post-title" data-post-title>Post title</h1>
+        <div class="post-meta">
+          <span data-post-date>May 1, 2026</span>
+          <span>•</span>
+          <span data-post-reading>3 min read</span>
+          <span>•</span>
+          <span data-post-tags></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="post-body" data-post-body>
+          <!-- Filled by JS -->
+        </article>
+
+        <div class="share-bar">
+          <span>Share this chapter of the mystery</span>
+          <div class="share-buttons">
+            <button class="btn-ghost" type="button" data-share-twitter>Twitter</button>
+            <button class="btn-ghost" type="button" data-share-facebook>Facebook</button>
+            <button class="btn-ghost" type="button" data-share-copy>Copy link</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> GUYMYSTERIOUS – for the ones who feel the quiet ache.</div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

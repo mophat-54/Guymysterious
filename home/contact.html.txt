@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact – GUYMYSTERIOUS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span>GUY</span>MYSTERIOUS
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="section-title">Write to the mysterious guy</h1>
+          <p class="section-subtitle">
+            For echoes, confessions, collaborations, or just to say “this felt like my life”.
+          </p>
+        </div>
+
+        <form class="form" data-contact-form>
+          <div>
+            <label class="label">Name</label>
+            <input type="text" class="input" required />
+          </div>
+          <div>
+            <label class="label">Email</label>
+            <input type="email" class="input" required />
+          </div>
+          <div>
+            <label class="label">Message</label>
+            <textarea class="textarea" required></textarea>
+          </div>
+          <button class="btn-primary" type="submit">Send message</button>
+        </form>
+
+        <div class="newsletter">
+          <div class="newsletter-title">Just want to watch the story unfold?</div>
+          <div class="newsletter-subtitle">
+            Join the low‑frequency newsletter and get new chapters of drama, lessons, and poems
+            when they arrive.
+          </div>
+          <form class="newsletter-row" data-newsletter-form>
+            <input
+              type="email"
+              class="input"
+              placeholder="your@email.com"
+              required
+            />
+            <button class="btn-primary" type="submit">Join the mystery</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> GUYMYSTERIOUS – for the ones who feel the quiet ache.</div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blog – GUYMYSTERIOUS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span>GUY</span>MYSTERIOUS
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="section-title">All chapters of the mystery</h1>
+          <p class="section-subtitle">
+            Poems, life lessons, drama, and the kind of honesty that usually shows up at 3 a.m.
+          </p>
+        </div>
+
+        <div class="blog-toolbar">
+          <input
+            type="search"
+            class="search-input"
+            placeholder="Search by title, mood, or chaos..."
+            data-blog-search
+          />
+          <div class="chip-row">
+            <button class="chip active" data-chip="All">All</button>
+            <button class="chip" data-chip="Poems">Poems</button>
+            <button class="chip" data-chip="Essays">Essays</button>
+          </div>
+        </div>
+
+        <div class="grid" data-blog-list></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> GUYMYSTERIOUS – for the ones who feel the quiet ache.</div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

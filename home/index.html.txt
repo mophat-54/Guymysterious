@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GUYMYSTERIOUS – Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span>GUY</span>MYSTERIOUS
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-kicker">personal blog · mystery & messy truths</div>
+        <h1 class="hero-title">
+          Dear mysterious reader, welcome into my world of mystery and roller coasters of life.
+        </h1>
+        <p class="hero-subtitle">
+          dear mysterious reader, i don't know your name, but know the quiet ache that brings someone
+          to a world like mine. Welcome into my world of mystery, life experieces, drama, lessons,
+          poems and roller coasters of life, love, desire and passions.
+        </p>
+        <div class="hero-meta">
+          <span class="hero-pill">Drama · Lessons · Poems · Desire</span>
+          <span>For anyone who’s ever felt too much and said too little.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Latest pieces</h2>
+          <p class="section-subtitle">
+            Fresh pages from the ongoing drama between life, love, and everything in between.
+          </p>
+        </div>
+        <div class="grid grid-3" data-blog-list></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="newsletter">
+          <div class="newsletter-title">Stay in the mystery</div>
+          <div class="newsletter-subtitle">
+            No spoilers, just occasional updates when a new chapter of chaos and tenderness drops.
+          </div>
+          <form class="newsletter-row" data-newsletter-form>
+            <input
+              type="email"
+              class="input"
+              placeholder="your@email.com"
+              required
+            />
+            <button class="btn-primary" type="submit">Enter the loop</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> GUYMYSTERIOUS – for the ones who feel the quiet ache.</div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
